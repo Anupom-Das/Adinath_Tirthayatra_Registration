@@ -1,0 +1,239 @@
+ 
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #f3f9ff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 🔹 Top Scrolling Section */
+    .scrolling-text {
+      width: 100%;
+      background: #ffefd5;
+      color: #b30000;
+      font-weight: bold;
+      font-size: 17px;
+      padding: 8px 0;
+      white-space: nowrap;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .scrolling-text p {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll-left 210s linear infinite;
+      animation-delay: -105s;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    form {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 95%;
+      max-width: 400px;
+      margin-top: 40px;
+      display: none;
+    }
+
+    h1 {
+      padding-top: 10px;
+      text-align: center;
+      color: #333;
+    }
+
+    h2 {
+      text-align: center;
+      color: #007bff;
+      margin-bottom: 20px;
+    }
+
+    input, textarea, select, button {
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    #cash-provider-field, #transaction-field {
+      display: none;
+      transition: all 0.3s ease;
+    }
+
+    .footer-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+      gap: 15px;
+    }
+
+    .footer-section img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid #007bff;
+      object-fit: cover;
+    }
+
+    .footer-section p {
+      font-size: 14px;
+      color: #333;
+      font-weight: bold;
+    }
+
+    /* 🔹 Continuous Slideshow */
+    .slideshow {
+      width: 100%;
+      max-width: 900px;
+      height: 450px;
+      margin: 50px auto 40px;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      display: block;
+    }
+
+    .slides {
+      display: flex;
+      width: calc(100% * 22);
+      animation: continuousSlide 100s linear infinite;
+    }
+
+    .slides img {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+    }
+
+    @keyframes continuousSlide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-83.3%); }
+    }
+  
+
+  /* 🔹 Video Section Layout */
+.video-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+}
+
+.video-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: nowrap; /* Always 2 videos side by side */
+}
+
+.video-box {
+  width: 45%;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.3s;
+}
+
+.video-box:hover {
+  transform: scale(1.03);
+}
+
+.video-box video {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.video-box p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ❌ No responsive change, mobile view will also show 2×2 grid */
+
+
+.two-btn-section {
+  text-align: center;
+  padding: 20px;
+}
+
+.btn-group {
+  margin-bottom: 20px;
+}
+
+.btn-group button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.content-box {
+  display: none;
+  margin-top: 15px;
+}
+
+.content-box img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.content-box p {
+  font-size: 16px;
+  padding: 0 10px;
+}
+
+
+
+
+.hide-btn {
+  display: block;
+  margin-bottom: 15px;
+  padding: 7px 15px;
+  background: #ff4c4c;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 50%;
+  margin-left: 120px;
+}
